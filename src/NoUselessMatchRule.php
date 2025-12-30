@@ -30,7 +30,7 @@ final class NoUselessMatchRule implements Rule
             if ($arm->conds === null) {
                 return [
                     RuleErrorBuilder::message(
-                        'Match statement has 2 arms, one of which is a default, and should be an if else statement instead.',
+                        'Match expression has 2 arms, one of which is a default, and should be an if else statement instead.',
                     )->identifier('match.useless')->build(),
                 ];
             }

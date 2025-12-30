@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-function test(mixed $foo, mixed $bar, mixed $baz, mixed $a): void
+function test(mixed $foo): void
 {
     match ($foo) {
         true => throw new Exception('foo'),

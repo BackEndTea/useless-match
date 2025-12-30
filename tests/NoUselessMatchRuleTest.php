@@ -19,12 +19,12 @@ final class NoUselessMatchRuleTest extends RuleTestCase
     {
         $this->analyse([__DIR__ . '/data/test-data.php'], [
             [
-                'Match statement has 2 arms, one of which is a default, and should be an if else statement instead.',
-                5,
+                'Match expression has 2 arms, one of which is a default, and should be an if else statement instead.',
+                7,
             ],
             [
-                'Match statement has 2 arms, one of which is a default, and should be an if else statement instead.',
-                10,
+                'Match expression has 2 arms, one of which is a default, and should be an if else statement instead.',
+                12,
             ],
         ]);
     }
